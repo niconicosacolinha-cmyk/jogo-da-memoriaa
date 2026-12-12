@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<button id="visao" title="Usar Visão">
+    <img src="imagens/visao_1.png">
+</button>
+
+
+
+<div id="notificacao-nivel" style="display: none;">
+    <div id="notificacao-conteudo">
+        <img id="moldura-nivel" src="" alt="Notificação">
+
+        <img id="carta-desbloqueada" src="" alt="Carta desbloqueada">
+
+        <p id="efeito-desbloqueio"></p>
+
+        <button id="fechar-notificacao">CONTINUAR</button>
+    </div>
+</div>
+
+
+
+<body>
+    <div id="barra-nivel">
+    <div id="progresso"></div>
+    <img src="imagens/barra.png">
+</div>
+
+    <div id="contador">
+    <img src="imagens/olho.png">
+    <span>0</span>
+
+    <img src="imagens/tentativa.png">
+    <span id="erros">0</span>
+</div>
+    <button id="reiniciar">+ Uma Dose</button>
+
+    <h1></h1>
+    <div id="escolha-fogueira" style="display: none;">
+    <h2>A Fogueira despertou</h2>
+    <p>Escolha uma carta para sacrificar:</p>
+    <div id="opcoes-fogueira"></div>
+</div>
+    <div id="painel-missao">
+    <h3>OBJETIVO</h3>
+    <p id="texto-missao">Aguardando uma missão...</p>
+</div>
+<div id="colecao-desbloqueios">
+    <span id="contador-colecao">0/2</span>
+    <div id="lista-colecao"></div>
+</div>
+    
+    <div id="game-board">
+        <div class="card">CU</div>
+         <div class="card">CU</div>
+          <div class="card">CU</div>
+           <div class="card">CU</div>
+            <div class="card">CU</div>
+             <div class="card">CU</div>
+              <div class="card">CU</div>
+               <div class="card">CU</div>
+                <div class="card">CU</div>
+                 <div class="card">CU</div>
+                  <div class="card">CU</div>
+                   <div class="card">CU</div>
+
+</div>
+
+<div id="orbe-nivel">
+    <span id="valor-nivel">0</span>
+</div>
+<div id="final-vitoria" style="display: none;">
+    <div id="mensagem-vitoria">
+        <h1>A BRUXA FOI QUEIMADA</h1>
+        <p>O ciclo chegou ao fim.</p>
+        <button id="continuar-vitoria">CONTINUAR</button>
+    </div>
+</div>
+<script src="scripts.js"></script>
+</body>
+</html>
